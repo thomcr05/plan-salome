@@ -1,0 +1,17 @@
+{
+  "name": "Plan Salomé · Natación",
+  "short_name": "Plan Salomé",
+  "description": "Plan de transición de 5 semanas: agua, Movilidad General y reportes compartidos con el entrenador.",
+  "lang": "es-CO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef4f6",
+  "theme_color": "#0f6e86",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
